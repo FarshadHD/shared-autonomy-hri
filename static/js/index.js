@@ -1,0 +1,1 @@
+document.querySelectorAll('a.disabled').forEach((link)=>{link.addEventListener('click',(event)=>event.preventDefault());});
